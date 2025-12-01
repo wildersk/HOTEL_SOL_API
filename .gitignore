@@ -1,0 +1,37 @@
+# --- ARCHIVOS DE CONFIGURACIÓN Y SECRETOS (¡CRUCIAL!) ---
+# Estos son los archivos que creamos en el paso anterior
+conexiones.config
+appsecrets.config
+
+# --- CARPETAS DE COMPILACIÓN (Basura generada) ---
+# Nunca deben subirse, ocupan espacio y causan conflictos
+[Bb]in/
+[Oo]bj/
+
+# --- VISUAL STUDIO (Archivos temporales del IDE) ---
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# --- PAQUETES NUGET ---
+# Las carpetas de paquetes se restauran solas, no se suben
+packages/
+*.nupkg
+
+# --- DATOS Y LOGS ---
+# Evita subir bases de datos locales (.mdf) o logs de error
+App_Data/
+*.log
+
+# --- ARCHIVOS DEL SISTEMA OPERATIVO ---
+Thumbs.db
+.DS_Store
+
+# --- DATOS PROPIOS ---
+Datos/
+
+# --- OTROS ---
+# Si usas Crystal Reports u otras herramientas que generan temporales
+*.rpt
