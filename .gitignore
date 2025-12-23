@@ -2,6 +2,8 @@
 # Estos son los archivos que creamos en el paso anterior
 conexiones.config
 appsecrets.config
+secrets.json
+.env
 
 # --- CARPETAS DE COMPILACIÓN (Basura generada) ---
 # Nunca deben subirse, ocupan espacio y causan conflictos

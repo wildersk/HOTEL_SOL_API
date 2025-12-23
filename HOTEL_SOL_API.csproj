@@ -200,7 +200,9 @@
     <Compile Include="Areas\HelpPage\SampleGeneration\TextSample.cs" />
     <Compile Include="Areas\HelpPage\XmlDocumentationProvider.cs" />
     <Compile Include="Controllers\clienteController.cs" />
+    <Compile Include="Controllers\habitacionController.cs" />
     <Compile Include="Controllers\HomeController.cs" />
+    <Compile Include="Controllers\hotelController.cs" />
     <Compile Include="Controllers\ValuesController.cs" />
     <Compile Include="Datos\Conexion.cs" />
     <Compile Include="Global.asax.cs">
@@ -208,6 +210,10 @@
     </Compile>
     <Compile Include="Models\CLIENTE\csCliente.cs" />
     <Compile Include="Models\CLIENTE\csEstructuraCliente.cs" />
+    <Compile Include="Models\HABITACION\csEstructuraHabitacion.cs" />
+    <Compile Include="Models\HABITACION\csHabitacion.cs" />
+    <Compile Include="Models\HOTEL\csEstructuraHotel.cs" />
+    <Compile Include="Models\HOTEL\csHotel.cs" />
     <Compile Include="Properties\AssemblyInfo.cs" />
   </ItemGroup>
   <ItemGroup>

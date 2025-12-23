@@ -23,5 +23,23 @@ namespace HOTEL_SOL_API.Controllers
                 model.CLI_TELEFONO
             ));
         }
+
+
+        [HttpPost]
+        [Route("rest/api/actualizarCliente")]
+
+        public IHttpActionResult ActualizarCliente(requestCliente model)        {
+            return Ok(new Models.CLIENTE.csCliente().actualizarCliente(
+                model.CLI_ID_CLIENTE,
+                model.CLI_PRIMER_NOMBRE,
+                model.CLI_SEGUNDO_NOMBRE,
+                model.CLI_PRIMER_APELLIDO,
+                model.CLI_SEGUNDO_APELLIDO,
+                model.CLI_EMAIL,
+                model.CLI_PASSWORD,
+                model.CLI_TELEFONO
+            ));
+        }
+
     }
 }

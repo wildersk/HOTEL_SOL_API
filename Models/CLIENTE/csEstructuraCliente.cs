@@ -10,6 +10,7 @@ namespace HOTEL_SOL_API.Models.CLIENTE
     {
         public class requestCliente
         {
+            public int CLI_ID_CLIENTE { get; set; } // para actualizar cliente
             public string CLI_PRIMER_NOMBRE { get; set; }
             public string CLI_SEGUNDO_NOMBRE { get; set; }
             public string CLI_PRIMER_APELLIDO { get; set; }
@@ -17,6 +18,7 @@ namespace HOTEL_SOL_API.Models.CLIENTE
             public string CLI_EMAIL { get; set; }
             public string CLI_PASSWORD { get; set; }
             public string CLI_TELEFONO { get; set; }
+
           
 
         }
